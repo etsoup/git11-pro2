@@ -3,9 +3,9 @@ package gr.aueb.cf;
 public class Main {
 
     public static void main(String[] args) {
-        int a =5;
-        int b =0;
-        int sum =0;
+        int a = 5;
+        int b = 0;
+        int sum = 0;
     }
     public static int add(int a, int b){
         return a +b;
